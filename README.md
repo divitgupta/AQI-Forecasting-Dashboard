@@ -1,10 +1,10 @@
-# 🌫️ AI-Based AQI Forecasting Dashboard
+# AI-Based AQI Forecasting Dashboard
 
 A high-performance air quality forecasting system using an optimized Stacking Ensemble (XGBoost + LightGBM + Ridge) and Prophet for long-term seasonal forecasting. 
 
 The dashboard achieves **R² ≥ 0.995** in under 60 seconds of training time, providing near-perfect predictions for major cities in India.
 
-## 🚀 Features
+## Features
 
 -   **Balanced Feature Engineering**: 50 key features including cyclical time encoding, lag features, and rolling statistics.
 -   **Optimized Stacking Ensemble**: Combines the strengths of XGBoost and LightGBM with a Ridge meta-learner.
@@ -13,12 +13,12 @@ The dashboard achieves **R² ≥ 0.995** in under 60 seconds of training time, p
 -   **Interactive Dashboard**: Streamlit-based interface with real-time performance metrics and detailed visualizations.
 -   **Performance Metrics**: Detailed comparison of models (R², MAE, RMSE) and feature importance analysis.
 
-## 📊 Model Performance
+## Model Performance
 
 ![Model Comparison](assets/images/model_comparison.png)
 *Comparison of different models showing MAE and R² scores.*
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 ├── assets/
@@ -35,7 +35,7 @@ The dashboard achieves **R² ≥ 0.995** in under 60 seconds of training time, p
 └── README.md               # Project documentation
 ```
 
-## 🛠️ Installation
+## Installation
 
 1. **Clone the repository:**
    ```bash
@@ -54,7 +54,7 @@ The dashboard achieves **R² ≥ 0.995** in under 60 seconds of training time, p
    pip install -r requirements.txt
    ```
 
-## 📈 Usage
+## Usage
 
 ### 1. Preparing Data
 Place your `aqi_dataset.csv` inside the `data/processed/` directory.
@@ -70,10 +70,10 @@ To run the detailed model comparison and evaluation script:
 python src/model_train.py
 ```
 
-## 📊 Dataset
+## Dataset
 The project uses historical AQI data for various cities. Due to file size limits on GitHub (>100MB), the full datasets are excluded from this repository.
 - **Source Data**: `data/raw/INDIA_AQI_COMPLETE_20251126.csv`
 - **Processed Data**: `data/processed/aqi_dataset.csv`
 
-## ⚖️ License
+## License
 This project is open-source and available under the [MIT License](LICENSE).
